@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "Минималистичный персональный дашборд для управления задачами, привычками, заметками и финансами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
